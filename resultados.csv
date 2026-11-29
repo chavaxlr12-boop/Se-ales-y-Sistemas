@@ -1,0 +1,17 @@
+escenario,caso,rho_envolvente,nmse_envolvente_db,rho_coherente,nmse_coherente_db
+referencia,sin canal,1.0000,-63.86,1.0000,-50.49
+ruido,SNR=30 dB,0.9999,-35.94,0.9999,-35.82
+ruido,SNR=15 dB,0.9957,-20.55,0.9959,-20.81
+ruido,SNR=5 dB,0.9558,-10.46,0.9588,-10.51
+ruido,SNR=0 dB,0.8460,-5.24,0.8996,-6.49
+atenuacion,0 dB,0.9999,-36.22,0.9999,-36.00
+atenuacion,10 dB,0.9988,-26.26,0.9988,-26.31
+atenuacion,20 dB,0.9876,-16.05,0.9886,-16.28
+atenuacion,30 dB,0.8321,-5.03,0.8932,-6.08
+distorsion,Lineal (referencia),1.0000,-63.86,1.0000,-50.49
+distorsion,No lineal cuadrática (a2=0.3),1.0000,-40.30,1.0000,-44.43
+distorsion,No lineal cúbica (a3=-0.25),0.8902,-3.97,0.8739,-3.74
+distorsion,Saturación (recorte en ±1.1),0.9751,-10.89,0.9738,-10.72
+sobremodulacion,m=0.5,1.0000,-63.86,1.0000,-47.96
+sobremodulacion,m=1.0,1.0000,-63.86,1.0000,-53.03
+sobremodulacion,m=1.5,0.9764,-12.63,1.0000,-55.69
